@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10131c;
+    color: #f4f4f5;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background: #191f2d;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.marca img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 7px;
+}
+
+nav a:hover {
+    background: #35425b;
+}
+
+.conteudo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.destaque {
+    text-align: center;
+    padding: 55px 20px;
+    background: #202a3c;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.destaque h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.secao {
+    margin: 30px 0;
+}
+
+.secao h2 {
+    margin-bottom: 15px;
+}
+
+.secao p {
+    margin-bottom: 12px;
+}
+
+.elementos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.elemento {
+    padding: 28px;
+    text-align: center;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.fogo {
+     background: #a93d35; 
+    }
+
+.agua {
+     background: #286da8; 
+    }
+
+.terra {
+     background: #887044; 
+    }
+
+.planta {
+     background: #397a4a; 
+    }
+
+.equipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.membro {
+    background: #202a3c;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.membro img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+}
+
+.membro p {
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #191f2d;
+    margin-top: 50px;
+}
+
+@media (max-width: 800px) {
+    .elementos, .equipe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .elementos, .equipe {
+        grid-template-columns: 1fr;
+    }
+
+    .destaque h1 {
+        font-size: 32px;
+    }
+}
