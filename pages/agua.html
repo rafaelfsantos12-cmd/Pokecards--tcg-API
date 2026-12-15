@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéCards - Água</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/temas.css">
+    <script src="../js/api.js"></script>
+</head>
+<body class="tema-agua">
+
+    <header class="topo">
+        <a class="marca" href="../index.html">
+            <img src="../assets/img/pokemon-card-logo.png" alt="Logo PokéCards">
+            <span>PokéCards TCG</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="fogo.html">Fogo</a>
+            <a href="agua.html">Água</a>
+            <a href="terra.html">Terra</a>
+            <a href="planta.html">Planta</a>
+            <a href="../equipe.html">Equipe</a>
+        </nav>
+
+        <section class="titulo-pagina">
+            <h1>Pokémon de Água</h1>
+            <p>Conheça as cartas dos Pokémon do elemento Água.</p>
+        </section>
+    </header>
+
+    <main>
+        <section id="cards-agua" class="cards"></section>
+    </main>
+
+    <footer>
+        <p>PokéCards TCG - Projeto Integrador</p>
+    </footer>
+
+    <script>
+        carregarCardsPorTipo("water", "cards-agua");
+    </script>
+
+</body>
+</html>

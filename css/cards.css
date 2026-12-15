@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #191f2e;
+    padding: 10px 3%;
+    color: white;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.marca img {
+    width: 45px;
+    height: 45px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.titulo-pagina {
+    text-align: right;
+    color: white;
+}
+
+.titulo-pagina h1 {
+    font-size: 20px;
+}
+
+.titulo-pagina p {
+    font-size: 12px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0 50px;
+}
+
+.tcg-card {
+    background: #27272a;
+    border: 4px solid gray;
+    border-radius: 18px;
+    padding: 15px;
+    width: 30%;
+    text-align: center;
+}
+
+.card-header {
+    border-bottom: 2px solid gray;
+    padding-bottom: 10px;
+}
+
+.card-header h3 {
+    font-size: 18px;
+}
+
+.card-img {
+    background: #3f3f46;
+    border-radius: 12px;
+    margin: 15px 0;
+    padding: 10px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.card-types {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.badge {
+    background: gray;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-info {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card-hp {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.erro {
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+}
