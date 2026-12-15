@@ -100,42 +100,53 @@ nav a:hover {
 }
 
 .fogo {
-     background: #a93d35; 
-    }
+    background: #a93d35;
+}
 
 .agua {
-     background: #286da8; 
-    }
+    background: #286da8;
+}
 
 .terra {
-     background: #887044; 
-    }
+    background: #887044;
+}
 
 .planta {
-     background: #397a4a; 
-    }
+    background: #397a4a;
+}
 
 .equipe {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
 .membro {
-    background: #202a3c;
-    border-radius: 12px;
-    padding: 20px;
+    background: #202c40;
+    border-radius: 15px;
+    padding: 25px;
+    width: 40%;
     text-align: center;
 }
 
 .membro img {
-    width: 110px;
-    height: 110px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.membro h2 {
+    margin-bottom: 10px;
 }
 
 .membro p {
     margin: 8px 0;
+}
+
+.membro a {
+    color: white;
 }
 
 footer {
@@ -146,13 +157,13 @@ footer {
 }
 
 @media (max-width: 800px) {
-    .elementos, .equipe {
+    .elementos {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 500px) {
-    .elementos, .equipe {
+    .elementos {
         grid-template-columns: 1fr;
     }
 
